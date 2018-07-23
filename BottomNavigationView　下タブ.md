@@ -1,8 +1,8 @@
 BottomNavigationViewにリスナーをセットする
 
-``        
+````        
 BottomNavigationView.setOnNavigationItemSelectedListener(mOnNavigationItemSelectedListener);
-``
+````
 
 mOnNavigationItemSelectedListenerを作成する
 どのタブを選択したのかここで分岐する
